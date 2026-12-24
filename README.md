@@ -4,14 +4,13 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=6C63FF&center=true&vCenter=true&width=420&lines=Aspiring+Software+Engineer+and;Admirer+of+simplicity+in+complex+systems)](https://git.io/typing-svg)
 
-
-
 </div>
 
 Interested in complex and efficient systems and clean architecture.
 
 - Backend development & system design
 - Full-stack JavaScript/TypeScript web applications
+- Data engineering — pipelines, warehousing & orchestration
 - Performance-oriented engineering mindset
 
 ---
@@ -25,19 +24,18 @@ Interested in complex and efficient systems and clean architecture.
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,materialui,redux" />
 
 ## Backend
-<img src="https://skillicons.dev/icons?i=nodejs,bun,express,nestjs,redis,nextjs" />
+<img src="https://skillicons.dev/icons?i=nodejs,bun,express,nestjs,redis" />
 
 ## Databases
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,mongoose" />
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
 
+## Data Engineering
+<img src="./assets/data-engineering.svg" alt="Snowflake, Databricks, Apache Spark, Apache Airflow" />
 
 ## Tools
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
 
 ---
-
-
-
 
 # Connect
 
